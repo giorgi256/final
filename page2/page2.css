@@ -1,0 +1,263 @@
+@font-face {
+  font-family: "playfair";
+  src: url(./fonts/playfair/static/PlayfairDisplay-Regular.ttf);
+}
+@font-face {
+  font-family: "inter";
+  src: url(./fonts/inter/static/Inter_18pt-Regular.ttf);
+}
+body {
+  background-color: #fefdf9;
+  padding-top: 115px;
+}
+
+p, a, label, span {
+  font-family: "inter";
+}
+
+a {
+  font-size: 17px;
+}
+
+h2 {
+  font-family: "playfair";
+  color: #092964;
+}
+
+p {
+  line-height: 1.5;
+  color: #092964;
+}
+
+.header {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  padding: 5px 0;
+  background-color: #c9e1f7;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header .title {
+  margin-left: 40px;
+}
+.header .icon {
+  margin-right: 30px;
+}
+.header .navigation {
+  margin-left: 18%;
+}
+.header a {
+  color: #185B9A;
+}
+.header a:hover {
+  text-decoration: underline;
+}
+.header img {
+  width: 157px;
+  height: 61px;
+}
+.header ul {
+  display: flex;
+  gap: 20px;
+}
+.header button {
+  border: none;
+  background: transparent;
+}
+.header button a:hover {
+  color: #3A7FC0;
+  text-decoration: none;
+}
+
+.section1 {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 0 20px;
+}
+.section1 .about {
+  background-color: #f4efeb;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 50%;
+  border-radius: 20px;
+}
+.section1 .about h1 {
+  font-size: 54px;
+  color: #092964;
+  margin-top: 40px;
+  margin-left: 30px;
+}
+.section1 .about .about-lullaby p {
+  font-size: 28px;
+  margin-left: 30px;
+  line-height: 1;
+  margin-top: 20px;
+}
+.section1 .about .paragraphs {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 30px 20px 0;
+}
+.section1 .about .describtion {
+  margin-left: 30px;
+}
+.section1 .about .describtion h2 {
+  font-size: 37px;
+}
+.section1 .about .describtion .certify {
+  font-size: 21px;
+  margin-top: 20px;
+}
+.section1 .woman {
+  background-image: url(./image/Smiling\ Young\ Woman.avif);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 738px;
+  height: 738px;
+  border-radius: 20px;
+}
+
+.section2 {
+  margin: 0 20px;
+}
+.section2 .row1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 80px;
+  margin-bottom: 30px;
+}
+.section2 .row1 h2 {
+  font-size: 54px;
+}
+.section2 .banner {
+  background-image: url(./image/yuvalna_cozy_and_enchanting_scene_of_a_wooden_cradle_in_a_seren_beb9f922-ec2e-4fcf-b8e3-55.avif);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 20px;
+  height: 576px;
+  width: auto;
+}
+.section2 .row3 {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+.section2 .row3 .big-size {
+  font-size: 37px;
+  line-height: 1.4;
+}
+.section2 .row3 .column {
+  display: grid;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+footer {
+  background-color: #c9e1f7;
+  width: 100%;
+}
+footer .footer {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 20px;
+}
+footer .footer .information h2 {
+  margin-top: 40px;
+}
+footer .footer .information h2 a {
+  color: #092964;
+  font-family: "playfair";
+  font-size: 37px;
+}
+footer .footer .information .san-francisco {
+  margin-top: 40px;
+}
+footer .footer .information .san-francisco a {
+  color: #092964;
+  text-decoration: underline;
+}
+footer .footer .information .links {
+  display: flex;
+  gap: 30px;
+  margin-top: 100px;
+}
+footer .footer .information .links a {
+  color: #092964;
+  text-decoration: underline;
+}
+footer .footer .information .wix-site {
+  margin-top: 20px;
+}
+footer .footer .information .wix-site a {
+  color: #092964;
+  text-decoration: underline;
+}
+footer .footer .form {
+  background-color: white;
+  border-radius: 20px;
+  margin-bottom: 100px;
+  margin-top: 30px;
+  padding: 30px 20px 20px;
+}
+footer .footer .form span {
+  font-size: 20px;
+  color: #092964;
+}
+footer .footer button {
+  font-family: "inter";
+  background-color: #185b9a;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 170px;
+  font-size: 17px;
+  margin-top: 15px;
+  color: white;
+  cursor: pointer;
+}
+footer .footer button:hover {
+  background-color: #3a7fc0;
+}
+footer input[type=email] {
+  border: none;
+  border-bottom: 1px solid black;
+  outline: none;
+  background: transparent;
+  padding: 10px 0;
+  width: 100%;
+  margin-top: 20px;
+}
+footer input[type=email]::-moz-placeholder {
+  color: #185B9A;
+  font-size: 15px;
+  padding-left: 15px;
+}
+footer input[type=email]::placeholder {
+  color: #185B9A;
+  font-size: 15px;
+  padding-left: 15px;
+}
+footer form p {
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+footer form input[type=checkbox] {
+  height: 17px;
+  width: 17px;
+  margin-right: 15px;
+  margin-top: 10px;
+}
+footer label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  color: #092964;
+}/*# sourceMappingURL=page2.css.map */
